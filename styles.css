@@ -299,3 +299,41 @@
     z-index: 3;
   }
 }
+
+
+/* DESKTOP HERO OVERLAP FIX — keep background title and intro in separate vertical zones */
+@media (min-width: 761px) {
+  .hero-stage {
+    min-height: 820px;
+  }
+  .hero-back-title {
+    top: 3%;
+    left: 50%;
+    width: 100%;
+    line-height: .78;
+  }
+  .hero-back-title span {
+    font-size: clamp(88px, 11vw, 150px);
+  }
+  .hero-back-title b {
+    font-size: clamp(96px, 12vw, 165px);
+  }
+  .hero-intro {
+    bottom: 5%;
+    left: 0;
+    width: 53%;
+    max-width: 620px;
+  }
+  .hero-intro h1 {
+    font-size: clamp(42px, 5.3vw, 72px);
+    line-height: .94;
+    margin-top: 4px;
+  }
+  .hero-portrait {
+    right: 1%;
+    width: min(48%, 650px);
+    height: 94%;
+  }
+  .hero-card-left { top: 31%; }
+  .hero-card-right { top: 43%; }
+}
