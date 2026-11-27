@@ -1,22 +1,16 @@
 # THE SO-CALLED EDITOR — Arun Kumar
 
-A responsive, static portfolio website for Arun Kumar. Built with HTML, CSS and vanilla JavaScript so it can be hosted for free without a build step, API key, database or paid service.
+Updated personal portfolio with Arun's supplied portrait and original orange/blue logo.
 
-## Preview locally
-Open `index.html` in a browser.
+## Files
+- `index.html` — page structure and content
+- `styles.css` — responsive orange + electric-blue cinematic theme
+- `script.js` — navigation and reveal animations
+- `assets/arun-kumar.webp` — supplied portrait, web-optimised
+- `assets/the-so-called-editor-logo.webp` — supplied logo, web-optimised
+- `favicon.svg` — matching orange/blue favicon
 
-## Publish with Vercel (Android-friendly)
-1. Create a new GitHub repository.
-2. Upload the contents of this folder (not the ZIP file itself) using GitHub's web interface.
-3. In Vercel, choose **Add New → Project**, import the GitHub repository and deploy.
-4. Framework preset: **Other**. Build command: leave blank. Output directory: leave blank / root.
-5. Vercel will provide a public `*.vercel.app` URL.
+## Publish updates
+Upload/replace all files in the root of the connected GitHub repository. Commit the changes. Vercel will automatically redeploy the connected project.
 
-## Personalise before sharing
-- In `index.html`, replace `your-email@example.com` with your email.
-- Replace the three social `href="#"` values with your profile URLs.
-- The showreel and project tiles are clearly marked visual placeholders. Replace them with actual work/video links when ready.
-- Do not present placeholder artwork as actual finished client work.
-
-## Tech
-HTML5 · CSS3 · Vanilla JavaScript · Google Fonts (optional external font loading)
+No build command, API key, database, or paid service is required.
