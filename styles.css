@@ -271,3 +271,31 @@
 .ai-tools-simple .ai-tools-heading h3{margin-bottom:0}
 
 .app-icon img{width:100%;height:100%;object-fit:contain;border-radius:inherit;display:block}.app-icon:has(img){overflow:hidden;padding:0;background:transparent;border:0}
+
+/* Desktop-site mode on phones and compact tablets: give AK's portrait real prominence */
+@media (min-width:761px) and (max-width:1100px){
+  .hero{padding-left:6%;padding-right:6%;}
+  .hero-stage{min-height:900px;max-width:100%;}
+  .hero-back-title{top:4%;}
+  .hero-back-title span{font-size:clamp(105px,18vw,190px);}
+  .hero-back-title b{font-size:clamp(112px,19vw,205px);}
+  .hero-portrait{right:-1%;width:min(70%,760px);height:100%;}
+  .hero-portrait img{width:100%;height:100%;object-fit:contain;object-position:center bottom;}
+  .hero-intro{left:0;bottom:4%;width:56%;max-width:570px;}
+  .hero-intro h1{font-size:clamp(48px,6.3vw,72px);}
+  .hero-card-left{left:1%;top:35%;}
+  .hero-card-right{right:0;top:49%;}
+}
+
+/* Official social logos: transparent PNG assets supplied by Arun */
+.social-card-icon{background:transparent!important;border-radius:10px;overflow:hidden;padding:0}
+.social-card-icon img{display:block;width:100%;height:100%;object-fit:contain;border-radius:10px}
+
+/* HERO CARD SPACING FIX — keep the Creative Mode card clear of the intro text */
+@media (min-width: 761px) {
+  .hero-card-left {
+    top: 24%;
+    left: 1%;
+    z-index: 3;
+  }
+}
