@@ -337,3 +337,14 @@
   .hero-card-left { top: 31%; }
   .hero-card-right { top: 43%; }
 }
+
+/* LIGHTWEIGHT SWARM CURSOR EFFECT — decorative only, never blocks clicks */
+.swarm-cursor-layer{position:fixed;inset:0;z-index:9999;pointer-events:none;overflow:hidden;contain:strict}
+.swarm-cursor{position:absolute;left:0;top:0;width:24px;height:30px;will-change:transform;opacity:0;filter:drop-shadow(0 2px 5px rgba(0,0,0,.45));transition:opacity .18s ease}
+.swarm-cursor svg{display:block;width:100%;height:100%}
+.swarm-cursor.is-visible{opacity:.9}
+.swarm-cursor.cursor-two{width:19px;height:25px;opacity:0;transition:opacity .2s ease}
+.swarm-cursor.cursor-three{width:17px;height:23px;opacity:0;transition:opacity .2s ease}
+.swarm-cursor-layer.is-active .cursor-two,.swarm-cursor-layer.is-active .cursor-three{opacity:.78}
+@media (hover:none),(pointer:coarse){.swarm-cursor-layer{display:none}}
+@media (prefers-reduced-motion:reduce){.swarm-cursor-layer{display:none!important}}
