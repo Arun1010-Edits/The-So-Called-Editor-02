@@ -809,8 +809,25 @@
   }
 }
 
-/* Native video player: show the complete source frame inside each portfolio card. */
-.work-video-frame{background:#05070c !important;display:flex;align-items:center;justify-content:center;}
-.work-video-frame .portfolio-video{display:block !important;width:100% !important;height:100% !important;max-width:100% !important;max-height:100% !important;object-fit:contain !important;object-position:center center !important;background:#05070c !important;border:0 !important;}
+
+/* Google Drive embedded playback — reliable preview player on desktop and mobile. */
+.work-video-frame{
+  position:relative !important;
+  display:block !important;
+  overflow:hidden !important;
+  aspect-ratio:9 / 16 !important;
+  background:#05070c !important;
+}
+.work-video-frame .portfolio-drive-embed{
+  display:block !important;
+  width:100% !important;
+  height:100% !important;
+  min-height:0 !important;
+  border:0 !important;
+  background:#05070c !important;
+}
 .work-video-frame .work-video-label{z-index:3;pointer-events:none;}
-@media(max-width:640px){.work-video-frame{aspect-ratio:9 / 16 !important;max-height:68svh !important;}.work-video-frame .portfolio-video{object-fit:contain !important;}}
+@media(max-width:760px){
+  .work-video-frame{aspect-ratio:9 / 16 !important;max-height:68svh !important;}
+  .work-video-frame .portfolio-drive-embed{width:100% !important;height:100% !important;}
+}
